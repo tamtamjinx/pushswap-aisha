@@ -43,6 +43,7 @@ void	push_chunks(t_stack **a, t_stack **b);
 void	sort_simple(t_stack **a, t_stack **b);
 void	sort_medium(t_stack **a, t_stack **b);
 void	sort_complex(t_stack **a, t_stack **b);
+void	assign_indices(t_stack *a);
 void	sort_adaptive(t_stack **a, t_stack **b);
 void	sa(t_stack **a);
 void	sb(t_stack **b);
