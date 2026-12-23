@@ -38,6 +38,7 @@ void	stack_add_back(t_stack **stack, t_stack **last,
 void	free_stack(t_stack **stack);
 void	free_split(char **tokens);
 int	get_chunk_size(int size);
+int	push_swap(int argc, char **argv, t_stack **a, t_stack **b);
 void	push_chunks(t_stack **a, t_stack **b);
 void	sort_simple(t_stack **a, t_stack **b);
 void	sort_medium(t_stack **a, t_stack **b);
