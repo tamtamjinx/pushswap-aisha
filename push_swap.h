@@ -1,0 +1,44 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: abaninas <abaninas@student.42amman.com>    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/18 14:45:00 by abaninas          #+#    #+#             */
+/*   Updated: 2026/11/23 13:05:34 by abaninas         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#ifndef PUSH_SWAP_H
+# define PUSH_SWAP_H
+
+#include <unistd.h>
+#include <stdlib.h>
+#include <stdio.h>
+
+typedef struct s_stack
+{
+	int             value;
+	int 			index;
+	struct s_stack  *next;
+}   t_stack;
+
+double	compute_disorder(t_stack *a);
+void	sort_medium(t_stack **a, t_stack **b);
+void	sort_adaptive(t_stack **a, t_stack **b);
+int	get_stack_size(t_stack *stack);
+void	set_index(t_stack *stack);
+int	get_chunk_size(int size);
+void	push_chunks(t_stack **a, t_stack **b);
+void	sort_simple(t_stack **a, t_stack **b);
+void	sort_medium(t_stack **a, t_stack **b);
+void	sort_complex(t_stack **a, t_stack **b);
+void	sort_adaptive(t_stack **a, t_stack **b);
+void    pa(t_stack **a, t_stack **b);
+void    pb(t_stack **a, t_stack **b);
+void    ra(t_stack **a);
+void    rb(t_stack **b);
+void    rra(t_stack **a);
+void    rrb(t_stack **b);
+#endif
