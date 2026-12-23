@@ -89,8 +89,6 @@ int	push_swap(int argc, char **argv, t_stack **a, t_stack **b)
     sort_complex(a, b);
 	else
     sort_adaptive(a, b);
-(void)bench;
-return (1);
 	(void)bench;
 	return (1);
 }
