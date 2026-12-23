@@ -81,7 +81,16 @@ int	push_swap(int argc, char **argv, t_stack **a, t_stack **b)
 		return (0);
 	if (!parse_args(argc, argv, first_arg, a))
 		return (0);
-	(void)strategy;
+	if (strategy == STRAT_SIMPLE)
+    sort_simple(a, b);
+	else if (strategy == STRAT_MEDIUM)
+    sort_medium(a, b);
+	else if (strategy == STRAT_COMPLEX)
+    sort_complex(a, b);
+	else
+    sort_adaptive(a, b);
+(void)bench;
+return (1);
 	(void)bench;
 	return (1);
 }
